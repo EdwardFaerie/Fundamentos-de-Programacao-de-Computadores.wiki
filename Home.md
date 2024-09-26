@@ -1,8 +1,20 @@
-# Fundamentos-de-Programacao-de-Computadores
-## Exercícios Resolvidos
-### Retirados do Livro: Fundamentos da Programação de Computadores.
-### Escrito por: Ana Fernanda Gomes Ascencio & Edilene Aparecida Veneruchi de Campos.
+# Wiki
+## Código
+### Visualização
+Para visualizar o código basta clicar dentro das pastas/arquivos na aba Code/Código. Isto abrirá a pasta e/ou arquivo para visualização de seu conteúdo!
 
-## Algoritmos e códigos resolvidos e escritos por:
-### Carlos Eduardo Dias Nunes, 18 Anos (2024).
-### Estudante da Fatec Professor José Camargo localizada em Jales, São Paulo, Brasil. 2º Semestre de Análise e Desenvolvimento de Sistemas (2024).
+***
+
+## Issues
+### Ajuda com código
+Para pedir ajuda de outros usuários dentro deste repositório, abra um issue com a label ajuda.
+
+***
+
+### Pergunta sobre algo
+Para perguntar para nós sobre algum código do repositório, abra um issue com a label pergunta
+
+***
+
+### Sugestões de conteúdos
+Para sugerir um conteúdo para o repositório, abra um issue com a label sugestão.
